@@ -1,2 +1,3 @@
 # Copyright for ITC 136
 
+We are using the standard MIT License, which grants license to any person to freely use the code within this ITC136 repository. They can use, copy, modify, merge, publish, distribute, sublicense, or sell copies of the code, but any copy they distribute must contain the original copyright and permission notice. The code is provided "as-is" and without warranty, and the author cannot be held liable for any damage or liability.
