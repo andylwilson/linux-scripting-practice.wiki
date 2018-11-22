@@ -1,0 +1,5 @@
+# How I Created a Custom Desktop Shortcut to My Script
+
+First I created a [stats.desktop](https://github.com/jetsetrez/itc136/blob/master/stats.desktop) file which will be used to execute the script we created in the prior lab. The desktop file becomes the shortcut and tells where the script to be executed exists as well as the image file that it will take on as its icon. I then downloaded an [icon file](https://github.com/jetsetrez/itc136/blob/master/logo.png) to my desktop to use with the shortcut.
+
+Then I pulled my [stats.sh](https://github.com/jetsetrez/itc136/blob/master/stats.sh) script file from Github to my local Ubuntu directory and copied it to the /usr/local/bin/ directory. Then I had to give execute permissions to my desktop file. Now double-clicking the shortcut executes the system information script we created previously. After verifying it worked, I copied the desktop and image files back to my local Github directory, then added, committed, and pushed them back to Github. Tada!
